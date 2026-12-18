@@ -14,6 +14,7 @@
 | [0496-next-greater-element-i](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/0724-find-pivot-index) |
+| [0973-k-closest-points-to-origin](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
@@ -33,6 +34,7 @@
 | [0258-add-digits](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/0326-power-of-three) |
+| [0973-k-closest-points-to-origin](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [2139-minimum-moves-to-reach-target-score](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/2139-minimum-moves-to-reach-target-score) |
 | [2169-count-operations-to-obtain-zero](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/2169-count-operations-to-obtain-zero) |
 ## Bit Manipulation
@@ -187,16 +189,28 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 ## Sorting
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/utkarsh1906-keshari/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
